@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #3B82F6;
+  --primary-dark: #1A2A6C;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-geist-sans, system-ui, -apple-system, sans-serif);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
